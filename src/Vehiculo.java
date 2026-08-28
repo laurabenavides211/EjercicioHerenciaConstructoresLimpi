@@ -40,7 +40,7 @@ public class Vehiculo {
         return precioBase;
     }
 
-    public boolean esImportado() {
+    public boolean getImportado() {
         return importado;
     }
 
