@@ -34,7 +34,6 @@ public class VehiculoElectrico extends Vehiculo{
         this.capacidadBateriaKWh = capacidadBateriaKWh;
         this.autonomiaKm = autonomiaKm;
         this.tipoCargador = tipoCargador;
-        int garantiaMeses = 12;
         this.garantiaMeses = garantiaMeses;
     }
 
